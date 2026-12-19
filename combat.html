@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DDLC - Simulateur de combat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="combat.css">
+    <script src="combat.js" defer></script>
+</head>
+
+<body>
+<button id="dark-mode" type="button">Dark Mode</button>
+
+<header class="combat-header">
+    <h1> SIMULATEUR DE COMBAT </h1>
+    <a href="index.html">← Retour à l'accueil</a>
+</header>
+
+<main class="combat-container">
+
+    <label for="adversaire">Choisir l'adversaire de Monika :</label>
+
+    <select id="adversaire">
+        <option value="sayori">Sayori</option>
+        <option value="natsuki">Natsuki</option>
+        <option value="yuri">Yuri</option>
+    </select>
+
+    <button id="commencer">Commencer le combat</button>
+
+    <section class="combattants">
+
+        <div class="personnage">
+            <h2>Monika</h2>
+            <div class="portrait">💚</div>
+            <p id="pv-monika">100 / 100 PV</p>
+            <div class="barre">
+                <div id="barre-monika"></div>
+            </div>
+        </div>
+
+        <div class="vs">VS</div>
+
+        <div class="personnage">
+            <h2 id="nom-adversaire">Sayori</h2>
+            <div class="portrait" id="portrait-adversaire">💙</div>
+            <p id="pv-adversaire">100 / 100 PV</p>
+            <div class="barre">
+                <div id="barre-adversaire"></div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="actions">
+
+        <h2 id="tour">En attente du combat...</h2>
+
+        <div id="attaques"></div>
+
+    </section>
+
+    <section class="journal">
+        <h2>Journal du combat</h2>
+        <div id="journal">
+            Le combat n'a pas encore commencé.
+        </div>
+    </section>
+
+    <h2 id="resultat"></h2>
+
+    <button id="recommencer">Recommencer</button>
+
+</main>
+
+</body>
+</html>

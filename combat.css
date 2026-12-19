@@ -1,0 +1,190 @@
+
+.combat-header {
+    text-align: center;
+    background-color: rgb(255, 223, 250);
+    padding: 20px;
+    color: rgb(255, 117, 234);
+}
+
+.combat-header a {
+    color: rgb(255, 117, 234);
+}
+
+.combat-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: rgba(255, 223, 250, 0.9);
+    border-radius: 15px;
+}
+
+.combat-container select,
+.combat-container button {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #ff75ea;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.combattants {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.personnage {
+    flex: 1;
+    min-width: 0;
+}
+
+.portrait {
+    font-size: 65px;
+    margin: 15px;
+}
+
+.vs {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff45cb;
+}
+
+.barre {
+    height: 18px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barre div {
+    height: 100%;
+    width: 100%;
+    background: #40c878;
+    transition: width 0.3s;
+}
+
+.actions {
+    margin: 30px 0;
+}
+
+#attaques {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+#attaques button {
+    background-color: #ffb6e9;
+    color: #70205c;
+    font-weight: bold;
+}
+
+#attaques button:hover,
+.combat-container button:hover {
+    background-color: #ff75d9;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.journal {
+    background: white;
+    color: #333;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#journal p {
+    margin: 8px 0;
+}
+
+#resultat {
+    color: #d72ba5;
+}
+
+body.dark .combat-header,
+body.dark .combat-container {
+    background-color: #222;
+}
+
+body.dark .journal {
+    background-color: #333;
+    color: white;
+}
+
+body.dark #attaques button {
+    background-color: #542044;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .combattants {
+        gap: 5px;
+    }
+
+    .portrait {
+        font-size: 45px;
+    }
+
+    .combat-container {
+        margin: 10px;
+        padding: 12px;
+    }
+
+    #attaques {
+        flex-direction: column;
+    }
+
+    #attaques button {
+        width: 100%;
+        margin: 0;
+    }
+}
+
+#dark-mode {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #ffcbf7;
+    color: #ec5fd7;
+    border: none;
+}
+
+body.dark {
+    background-image: url("ddlc_site/bgdark.jpg");
+    background-repeat: repeat;
+    color: white;
+}
+
+body.dark .combat-container {
+    background-color: #222;
+    color: white;
+}
+
+body.dark .combat-header {
+    background-color: black;
+}
+
+body.dark .journal {
+    background-color: #333;
+    color: white;
+}
+
+body.dark .journal p {
+    color: white;
+}
+
+body.dark #dark-mode {
+    background-color: black;
+    color: #e90081;
+}
